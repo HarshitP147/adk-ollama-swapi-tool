@@ -1,0 +1,14 @@
+[project]
+name = "builder-day-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "browser-use>=0.10.1",
+    "google-adk>=1.20.0",
+    "langgraph>=1.0.4",
+    "litellm>=1.80.8",
+    "pydantic-ai>=1.27.0",
+    "requests>=2.32.5",
+]
